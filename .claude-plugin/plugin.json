@@ -1,0 +1,23 @@
+{
+  "name": "marketing-skills",
+  "displayName": "Marketing skills for founders",
+  "version": "0.1.0",
+  "description": "A founder's marketing method for AI agents: understand customers and demand, choose an acquisition test, check the landing page, work out unit economics and prepare Meta ads. Works on its own; connect Egbe to have the agent launch and watch campaigns too.",
+  "author": {
+    "name": "Egbe",
+    "url": "https://egbe.ai"
+  },
+  "homepage": "https://github.com/egbe-ai/marketing-skills",
+  "repository": "https://github.com/egbe-ai/marketing-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "marketing",
+    "founders",
+    "startup",
+    "growth",
+    "go-to-market",
+    "meta-ads",
+    "landing-page",
+    "unit-economics"
+  ]
+}
