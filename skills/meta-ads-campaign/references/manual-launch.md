@@ -11,11 +11,13 @@ the plan needs is missing, stop and decide it with the founder.
 - A Facebook Page for the business and, for Instagram placements, the linked
   Instagram account.
 - An ad account in Meta Business settings with a payment method.
-- For a campaign that optimises for sign-ups or purchases: the Meta pixel (a
-  dataset in Events Manager) installed on the site, with the plan's event
-  recorded at least once from a real visit. Meta may also ask to verify the
-  website's domain in Business settings before it uses web events. A Traffic
-  campaign optimised for landing page views needs neither.
+- The Meta pixel (a dataset in Events Manager) installed on the site for any
+  goal other than link clicks: landing page views need it, and sign-up or
+  purchase goals also need the plan's event recorded at least once from a real
+  visit. Meta may also ask to verify the website's domain in Business settings
+  before it uses web events. Only a Traffic campaign optimised for link clicks
+  works without the pixel, and link clicks include accidental taps; decide that
+  trade-off with the founder before launch.
 - The creative files and the final URLs from the launch package.
 
 ## 1. Campaign
@@ -25,10 +27,15 @@ the plan needs is missing, stop and decide it with the founder.
    other website conversions.
 2. Name the campaign with the plan's `utm_campaign` value, so platform and
    product reports line up.
-3. Turn off options the plan does not use, such as an A/B test.
-4. Set a **campaign spending limit** equal to the plan's `media_cap_usd`. It is the
+3. Declare the plan's `special_ad_category` under **Special ad categories**
+   when it is not `none` (credit, employment, housing, social issues,
+   elections or politics). Meta then restricts age, gender, location and some
+   detailed targeting; if the plan's audience depends on those, stop and
+   revise the plan with the founder before building.
+4. Turn off options the plan does not use, such as an A/B test.
+5. Set a **campaign spending limit** equal to the plan's `media_cap_usd`. It is the
    hard ceiling if nobody checks the stop rules in time.
-5. Put the daily budget either on the campaign or on the ad set, as the plan's
+6. Put the daily budget either on the campaign or on the ad set, as the plan's
    `budget_level` says, never both.
 
 ## 2. Ad set
@@ -38,7 +45,9 @@ the plan needs is missing, stop and decide it with the founder.
    pixel event for Sales).
 2. Budget and schedule: the plan's daily budget and start date. Leave the end
    date empty unless the plan sets one; the stop rules end the test.
-3. Audience: the plan's locations, age range and languages. Turn Advantage+
+3. Audience: the plan's locations, age range and languages, and the plan's
+   interests under detailed targeting (search each one; Meta offers only some
+   names, so record the ones actually used in the plan). Turn Advantage+
    audience on or off as the plan says; with it on, Meta treats your audience
    as a suggestion and may reach beyond it.
 4. Placements: Advantage+ placements, or the manual list in the plan. Every

@@ -21,7 +21,10 @@ which parts to use for Meta, what to produce and how the campaign gets launched.
    `../market-and-acquisition/method/run-test.md`. Make creatives for the
    placements you choose: 1080×1080 square, 1080×1350 feed portrait and
    1080×1920 vertical are the usual canvases. Check every export for clipped or
-   unreadable text and invented UI or proof. Never present a synthetic voice or
+   unreadable text and invented UI or proof. If you cannot render images here,
+   deliver sources the founder can export at the exact sizes (for example HTML
+   with a render command) or a brief for a designer, and say that nobody has
+   looked at the final images yet. Never present a synthetic voice or
    face as a real customer's testimonial.
 4. **Check the destination** before any traffic: run the `destination-readiness`
    skill on the landing path with its Meta network reference

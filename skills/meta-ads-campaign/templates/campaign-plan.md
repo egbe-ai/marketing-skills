@@ -5,7 +5,7 @@ status: draft                     # draft | approved | launched | stopped | eval
 question: "Will founders who run a live SaaS click through to a free landing-page check?"
 outcome: "visits that start the check (product event: scan_started)"
 objective: OUTCOME_TRAFFIC        # OUTCOME_TRAFFIC | OUTCOME_LEADS | OUTCOME_SALES
-optimization_goal: LANDING_PAGE_VIEWS   # or OFFSITE_CONVERSIONS with a verified pixel event
+optimization_goal: LANDING_PAGE_VIEWS   # needs the Meta pixel; LINK_CLICKS works without it; OFFSITE_CONVERSIONS needs a verified pixel event
 budget_level: adset               # campaign | adset: where the daily budget sits
 daily_budget_usd: 15
 media_cap_usd: 105                # campaign spending limit set in Ads Manager
@@ -27,8 +27,10 @@ targeting:
   age_min: 25
   age_max: 54
   languages: [en]
+  interests: [Software as a service, Indie Hackers]   # detailed targeting, OR-combined; keep the ones Ads Manager offers
   advantage_audience: false
   placements: [facebook_feed, instagram_feed, instagram_stories, instagram_reels]
+special_ad_category: none        # set when the offer is credit, employment, housing, social issues or politics
 destination_url: https://example.com/check
 utm: "utm_source=meta&utm_medium=paid_social&utm_campaign=meta-2027-01-example&utm_content={{ad.name}}"
 destination_check: "audits/2027-01-10-destination/report.md (ready within inspected scope)"
