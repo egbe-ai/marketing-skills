@@ -69,6 +69,37 @@ For a question about delivered value or a post-click loss, use the relevant
 product method, carrying existing evidence, decisions and uncertainty.
 Do not restart the research or treat a campaign verdict as a verdict on the product.
 
+## Proposals that contact people
+
+When a proposal or plan has someone post, reply, comment or message as the
+business on any channel, such as community threads, creator or partner
+outreach, direct messages or email, write the contact step in three parts:
+
+- **Can start now:** public research, target lists and drafts for review.
+- **Who sends:** name who would post or send, and from which account or
+  address: the founder from their own account, another named person, or the
+  agent through an account the founder has connected and authorized for this.
+  If that is not decided, say so and ask the founder to choose.
+- **Contact, only when confirmed:** each unchecked condition: the community's or
+  platform's rules for this kind of contact, that account's eligibility, and the
+  sender's permission to act for the business. The agent acts only with the
+  founder's authorization and a working route.
+
+Keep all three parts in every later version of the proposal, including a
+follow-up that elaborates one piece of it, such as what a recipient sees and
+does after the first message, the message sequence or the timeline. When
+nothing has changed, one line is enough: "Still open: whether you send these
+from your own Instagram account or the brand's, and that account's messaging
+limits, which I haven't checked."
+
+For example: "I can shortlist recent threads and draft replies now. Who should
+post them: you from your own Reddit account, or someone else? Posting also
+waits on each subreddit's self-promotion rules, which I haven't checked, and on
+that account meeting their age or karma limits." An undecided sender and
+unchecked conditions do not block research or drafting. They decide only when
+contact can start. Where a channel method exists, such as
+[Reddit](method/channels/reddit.md), it adds that channel's details.
+
 ## Tools and Egbe
 
 This method does not depend on a particular tool. Where it names a skill whose
