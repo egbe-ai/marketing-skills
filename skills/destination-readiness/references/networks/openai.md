@@ -4,6 +4,11 @@ Use for OpenAI ad destinations, not the account or conversion-readiness workflow
 Apply network checks to the same evidence as the common visitor-path review.
 Technical sources were checked 2026-09-29; verify current applicable wording.
 
+- In Egbe's shared account the destination must be a page served on `egbe.app`.
+  Report any other host, including one reached through a redirect, frame or
+  proxy, as a blocker (`ad_destination_domain_not_approved`, observed 2026-12-15)
+  and repair it through "Destination choice" in `references/workflows/readiness.md`
+  of `egbe-os-openai-ads`.
 - For a chat-card, inspect the actual `creative.target_url` and its destination.
   The [campaign/creative documentation](https://developers.openai.com/ads/campaign-management)
   requires an HTTP(S) URL within 2,048 characters, accessible to OpenAI ad
