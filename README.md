@@ -32,12 +32,40 @@ claude plugin marketplace add egbe-ai/marketing-skills
 claude plugin install marketing-skills@egbe-marketing
 ```
 
-**Other agents.** Copy the folders under `skills/` into the folder your agent
-reads skills from (for example `.agents/skills/` or `.claude/skills/` in your
-project), or install them with your agent's skills tool.
+**Codex, Cursor and other agents**
+
+```sh
+npx skills add egbe-ai/marketing-skills
+```
+
+Or copy the folders under `skills/` into the folder your agent reads skills
+from (for example `.agents/skills/` or `.claude/skills/` in your project).
 
 Then ask your agent something like *"Plan a small Meta ads test for my
 product"* or *"Check my landing page before I run ads"*.
+
+## What an answer looks like
+
+Ask *"I charge $29 a month. Can Meta ads pay for themselves?"* and the agent
+works through `saas-unit-economics` like this (the inputs are example numbers
+for illustration, not benchmarks):
+
+> | Quantity | Value | Basis |
+> | --- | --- | --- |
+> | ARPU | $29 / month | your price, one plan |
+> | Gross margin | 80% | your estimate of hosting, AI and payment costs |
+> | Monthly churn | 5% | assumption until you have a cohort |
+> | Gross-profit LTV | $464 | 29 × 0.8 / 0.05, a steady-state model |
+> | CAC you can accept | $150 | your choice, about 3× below LTV |
+> | Click-to-customer rate needed at $1.20 CPC | 0.8% | 1.20 / 150 |
+>
+> The churn figure moves the answer most: at 10% LTV halves to $232, and a
+> $150 CAC leaves little margin. A small test that measures signup and
+> first payment rates will tell you more than any benchmark. Want me to plan
+> one with `meta-ads-campaign`?
+
+Every number carries its source, and anything assumed is marked as an
+assumption, so you can see what to check before spending money.
 
 ## Connect Egbe (optional)
 
