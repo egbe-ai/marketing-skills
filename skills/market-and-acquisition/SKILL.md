@@ -13,6 +13,7 @@ the whole process again.
 | --- | --- |
 | A supported view of the customer, problem, offer or opportunity | [Understand the market](method/market.md) |
 | A test worth running, with a reasoned channel and learning objective | [Choose a test](method/choose-test.md) |
+| An organic opportunity: what to offer, how people will find it and why it could bring customers | [Earn attention](method/organic.md) |
 | Materials for an already chosen channel, including an organic post | The relevant channel method in `method/channels/` |
 | A plan and materials, or readiness to launch, continue or resume with agreed observation | [Prepare and run](method/run-test.md) |
 | An explanation of the result and a justified next action | [Evaluate and decide](method/evaluate.md) |
@@ -83,7 +84,8 @@ outreach, direct messages or email, write the contact step in three parts:
 - **Contact, only when confirmed:** each unchecked condition: the community's or
   platform's rules for this kind of contact, that account's eligibility, and the
   sender's permission to act for the business. The agent acts only with the
-  founder's authorization and a working route.
+  founder's authorization and a working route, and only where the channel
+  allows it. Organic Reddit posts and replies are always published by a person.
 
 Keep all three parts in every later version of the proposal, including a
 follow-up that elaborates one piece of it, such as what a recipient sees and
