@@ -14,10 +14,11 @@ a plan and a launch package to carry out yourself.
 
 | Skill | Use it to | Without Egbe | With Egbe |
 | --- | --- | --- | --- |
-| `market-and-acquisition` | understand customers and demand, choose a test and channel, prepare and run it, decide from the results | the whole method | the agent also runs research, campaigns and recurring checks |
+| `market-and-acquisition` | understand customers and demand, choose a test and channel (ads, cold email, Reddit, X and Threads, YouTube), prepare and run it, decide from the results | the whole method | the agent also runs research, campaigns and recurring checks |
 | `destination-readiness` | check a landing page and its sign-up, booking or checkout path before sending traffic, against Meta, Google, Reddit, LinkedIn and OpenAI ad rules | the whole check, with your agent's browser | reads source and deployments of products hosted on Egbe |
 | `saas-unit-economics` | work out ARPU, margin, churn, LTV, CAC and what a channel can afford | the whole calculation | sourced benchmarks through Egbe search |
 | `meta-ads-campaign` | plan a Facebook and Instagram ads test and get it launched | plan, creatives brief and a step-by-step Ads Manager build | campaign built paused after your approval, results read and stop rules applied |
+| `animated-explainer` | build an animated explainer with a voice-over: a Short, Reel or TikTok, or a horizontal video | the whole build with Node.js, Playwright and ffmpeg; the voice from your own text-to-speech account | the same; Egbe adds no rendering |
 
 Start with `market-and-acquisition` when the question is broad ("how do I get
 my first customers?"); the channel and check skills are for when the question

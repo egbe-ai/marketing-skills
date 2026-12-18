@@ -1,6 +1,6 @@
 ---
 name: market-and-acquisition
-description: "A founder's marketing method: understand customers and demand, choose an acquisition test and channel (Meta, Google Search, Reddit, LinkedIn, OpenAI ads, cold email), prepare and run it, and decide what the results justify. Use for any marketing, growth or first-customers question before picking tactics."
+description: "A founder's marketing method: understand customers and demand, choose an acquisition test and channel (Meta, Google Search, Reddit, LinkedIn, OpenAI ads, cold email, organic YouTube), prepare and run it, and decide what the results justify. Use for any marketing, growth or first-customers question before picking tactics."
 ---
 
 # Market and acquisition
@@ -108,8 +108,8 @@ name starts with `egbe-os-` (for example `egbe-os-product-routines` or
 (an `egbe` MCP server or installed `egbe-os-*` skills). Otherwise do that step
 with the tools you have, or give the founder a clear instruction for it, and
 say what remains unchecked. The other skills in this collection
-(`destination-readiness`, `saas-unit-economics`, `meta-ads-campaign`) work
-without Egbe.
+(`destination-readiness`, `saas-unit-economics`, `meta-ads-campaign`,
+`animated-explainer`) work without Egbe.
 
 Paths such as `marketing/plans/<id>/plan.md` or `research/<id>/brief.md` are
 suggestions for keeping the work in the project; use the project's own layout
