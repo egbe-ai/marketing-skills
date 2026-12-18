@@ -76,6 +76,18 @@ what Egbe would do instead. To connect, install the
 Egbe's fees are paid from your Egbe wallet, and nothing is spent without your
 approval of the exact campaign.
 
+## Privacy
+
+The skills are Markdown instructions: no scripts, servers or connectors of
+their own, no telemetry, and they store and send nothing. Your agent reads the
+pages and files you point it at, with its own tools and settings. If you
+connect Egbe, what you send through it is covered by the
+[Egbe privacy policy](https://egbe.ai/privacy/).
+
+## Support
+
+Questions and problems: [open an issue](https://github.com/egbe-ai/marketing-skills/issues).
+
 ## Where the skills come from
 
 This repository is published automatically from Egbe's skill catalog, the
