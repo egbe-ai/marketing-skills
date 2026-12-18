@@ -29,7 +29,7 @@ is narrow.
 
 ```sh
 claude plugin marketplace add egbe-ai/marketing-skills
-claude plugin install marketing-skills@egbe-marketing
+claude plugin install egbe-marketing-skills@egbe-marketing
 ```
 
 **Codex, Cursor and other agents**
