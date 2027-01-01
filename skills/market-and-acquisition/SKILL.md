@@ -46,6 +46,11 @@ and explain whether it should continue, wait or be replaced, even when another
 action looks better now. Say which approvals are still needed to change or
 launch it.
 
+Before sending the first recommendation, go back over what your reads returned
+and what you calculated from them. Include each result that could change the
+choice, such as recorded product use beside low sign-ups, with its dates and,
+if there is one, a comparable period. Or say why it does not change the choice.
+
 When proposing creative work or a test, inspect saved competitor examples that
 bear on the choice. If a summary has empty copy fields or only metadata, follow
 its references and check relevant saved creatives or ad histories for
