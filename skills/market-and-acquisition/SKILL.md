@@ -13,6 +13,7 @@ the whole process again.
 | --- | --- |
 | A supported view of the customer, problem, offer or opportunity | [Understand the market](method/market.md) |
 | A test worth running, with a reasoned channel and learning objective | [Choose a test](method/choose-test.md) |
+| A shortlist of prospects, creators or partners | [Choosing whom to contact](#choosing-whom-to-contact) |
 | An organic opportunity: what to offer, how people will find it and why it could bring customers | [Earn attention](method/organic.md) |
 | Materials for an already chosen channel, including an organic post | The relevant channel method in `method/channels/` |
 | A plan and materials, or readiness to launch, continue or resume with agreed observation | [Prepare and run](method/run-test.md) |
@@ -84,6 +85,21 @@ plan and results; the playbook holds the ongoing method, not one campaign's setu
 For a question about delivered value or a post-click loss, use the relevant
 product method, carrying existing evidence, decisions and uncertainty.
 Do not restart the research or treat a campaign verdict as a verdict on the product.
+
+## Choosing whom to contact
+
+Judge each candidate by the signal the founder asked for. A narrower or indirect
+sign does not prove it, however recent or easy to act on: a clinic hiring its
+first receptionist may already employ nurses, so that is not evidence of a first
+employee, and a directory's staff count may be old or include the owner. Call a
+candidate a strong match, or recommend it first, only when a source shows the
+requested signal itself. If you would add "confirm this first" about the signal,
+the candidate is unconfirmed: keep it apart and say what would settle it.
+
+Clear evidence of the signal qualifies a candidate even when its timing is open;
+say what the source leaves open. In the reply, give the number that qualify
+against the number requested, such as "2 of the 8 you asked for". Do not count
+unconfirmed candidates or fill the list with them.
 
 ## Proposals that contact people
 
